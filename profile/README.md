@@ -66,10 +66,10 @@ Rejoignez notre communauté active et suivez nos actualités :
 
 | Plateforme | Lien |
 | :--- | :--- |
-| 💬 **Discord** | [Rejoindre le serveur Loutik](https://discord.gg/yqQJhYM9tK) |
-| 💼 **LinkedIn** | [Suivre Loutik](https://linkedin.com/company/loutik) |
-| 🎵 **TikTok** | [@LoutikOrg](https://tiktok.com/@loutikorg) |
-| 📸 **Instagram** | [@LoutikOrg](https://instagram.com/loutikorg) |
+| 💬 **Discord** | [Rejoindre le serveur Loutik](https://discord.loutik.fr) |
+| 💼 **LinkedIn** | [Loutik](https://linkedin.com/company/loutik) |
+| 🎵 **TikTok** | [@loutik_hebergement](https://tiktok.com/@loutik_hebergement) |
+| 📸 **Instagram** | [@loutik_hebergement](https://instagram.com/loutik_hebergement) |
 | 🌐 **Site Web** | [www.loutik.fr](https://www.loutik.fr) |
 
 ---
